@@ -1,0 +1,146 @@
+{
+  "schema": "dsh-conversation-archive/v1",
+  "generatedAt": "2026-12-27T09:10:28.345Z",
+  "generatedAtLocal": "2026-12-27 17:10",
+  "timezone": "Asia/Shanghai",
+  "generator": "study-platform/tools/export-sessions.mjs",
+  "scope": {
+    "mode": "single",
+    "sessionId": "session-46d595bc-8334-4ff5-908f-cce3331a6186",
+    "pinned": true
+  },
+  "source": {
+    "sessionsRoot": "C:\\Users\\20832\\.dsh\\sessions\\--C-Users-20832-Documents-deepseek-harness-default-workspace--",
+    "sessionFile": "session.v4.jsonl.zstd",
+    "scannedDirectories": 60,
+    "rootSessions": 1,
+    "subagentSessions": 0,
+    "skippedSessions": 0
+  },
+  "stats": {
+    "scannedDirectories": 60,
+    "rootSessions": 1,
+    "exportedSessions": 1,
+    "excludedSubagentSessions": 0,
+    "skippedSessions": 0,
+    "emptySessions": 0,
+    "sessionsWithoutAssistantText": 0,
+    "sessionsWithoutUserMessages": 0,
+    "userMessages": 40,
+    "assistantMessages": 50,
+    "dialogueMessages": 90,
+    "workflowMessages": 58,
+    "agentRelayMessages": 23,
+    "subagentSettledNotices": 35,
+    "toolCalls": 1224,
+    "assistantSteps": 954,
+    "turns": 43,
+    "abortedTurns": 7,
+    "turnEndReasons": {
+      "completed": 34,
+      "aborted": 7,
+      "interrupted": 1
+    },
+    "noVisibleReplyTurns": 5,
+    "partialReplyTurns": 3,
+    "noteBlocks": 8,
+    "dialogueCharacters": 81477,
+    "workflowCharacters": 125783,
+    "visibleCharacters": 207260,
+    "ignoredUserMessages": 71,
+    "ignoredUserMessageKinds": {
+      "time-context": 41,
+      "runtime-context": 8,
+      "skill-catalog": 6,
+      "agent-instructions": 5,
+      "compact-checkpoint": 4,
+      "goal": 3,
+      "tool-jobs": 2,
+      "user-approval": 1,
+      "tool-goal": 1
+    },
+    "hiddenFromExport": {
+      "reasoningParts": 954,
+      "toolCallParts": 1224,
+      "toolResultEvents": 1292,
+      "systemDeveloperMessages": 12,
+      "compactionEvents": 81,
+      "requestEvents": 23,
+      "injectedUserMessages": 71
+    },
+    "redactions": {
+      "total": 0,
+      "byRule": {}
+    },
+    "unparseableLines": 0,
+    "activeSessions": [
+      {
+        "id": "session-46d595bc-8334-4ff5-908f-cce3331a6186",
+        "shortId": "46d595bc",
+        "displayTitle": "开发线性代数与高数出题插件",
+        "file": "conversations/2026-12-14_46d595bc.html",
+        "lastEventAt": "2026-12-27T09:10:27.398Z",
+        "lastEventAtLocal": "2026-12-27 17:10"
+      }
+    ],
+    "latestRootSession": {
+      "id": "session-46d595bc-8334-4ff5-908f-cce3331a6186",
+      "shortId": "46d595bc",
+      "displayTitle": "开发线性代数与高数出题插件",
+      "file": "conversations/2026-12-14_46d595bc.html",
+      "active": true,
+      "lastEventAt": "2026-12-27T09:10:27.398Z",
+      "lastEventAtLocal": "2026-12-27 17:10"
+    },
+    "output": {
+      "conversationFiles": 1,
+      "conversationsBytes": 545565,
+      "indexHtmlBytes": 377866
+    }
+  },
+  "conversations": [
+    {
+      "id": "session-46d595bc-8334-4ff5-908f-cce3331a6186",
+      "shortId": "46d595bc",
+      "file": "conversations/2026-12-14_46d595bc.html",
+      "title": "开发线性代数与高数出题插件",
+      "recordedTitle": "开发线性代数与高数出题插件",
+      "titleSource": "provider",
+      "firstPrompt": "自行编写一个出题的小插件，科目内容为线性代数以及高数，自行上网搜索学习南开大学工科大类大一期末考试试题以及考试范围，可以在github上搜索也可以在nkustudy也可以自行搜索，以上多个渠道都要进行，先自行搜索并学习，了解学习内容之后再回来找我，要求搜索内容一定要广，考试试题可以不局限于南开大许多，也可搜索其他高校期中期末真题以及考研试题，只要范围和大一期末考试范围对的上就行，高数到微分方程截至，线性代数到二次型结束，全面搜索，不怕时间长不怕token消耗多，干就完了",
+      "firstPromptPreview": "自行编写一个出题的小插件，科目内容为线性代数以及高数，自行上网搜索学习南开大学工科大类大一期末考试试题以及考试范围，可以在github上搜索也可以在nkustudy也可以自行搜索，以上多个渠道都要进行，先自行搜索并学习，了解学习内容之后再回来找我，要求搜索内容一定要广，考试试题可以不局限于南开大许多，也可搜索其他高校期…",
+      "createdAt": "2026-12-14T13:32:55.670Z",
+      "createdAtLocal": "2026-12-14 21:32",
+      "lastActivityAt": "2026-12-27T09:10:27.398Z",
+      "lastActivityLocal": "2026-12-27 17:10",
+      "lastEventType": "job/registered",
+      "active": true,
+      "counts": {
+        "user": 40,
+        "assistant": 50,
+        "workflow": 58,
+        "agentRelay": 23,
+        "subagentSettled": 35,
+        "toolCalls": 1224,
+        "assistantSteps": 954,
+        "turns": 43,
+        "abortedTurns": 7,
+        "noVisibleReplyTurns": 5,
+        "partialReplyTurns": 3,
+        "noteBlocks": 8,
+        "ignoredUserMessages": 71
+      },
+      "dialogueMessages": 90,
+      "dialogueCharacters": 81477,
+      "workflowCharacters": 125783,
+      "bytes": 545565,
+      "dir": "session-46d595bc-8334-4ff5-908f-cce3331a6186",
+      "preset": "standard",
+      "delegationDepth": 0,
+      "unparseableLines": 0
+    }
+  ],
+  "excluded": {
+    "subagents": [],
+    "skipped": []
+  }
+}

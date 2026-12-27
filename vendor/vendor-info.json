@@ -1,0 +1,24 @@
+{
+  "note": "由 scripts/sync-vendor.mjs 生成；版本升级后请重新运行该脚本（先 npm install）。运行时与构建均不依赖 node_modules。",
+  "syncedAt": "2026-12-27T03:42:22.470Z",
+  "marked": {
+    "version": "18.4.4",
+    "license": "MIT",
+    "files": [
+      "marked/marked.umd.js"
+    ],
+    "source": "npm:marked@lib/marked.umd.js"
+  },
+  "katex": {
+    "version": "0.19.3",
+    "license": "MIT",
+    "files": [
+      "katex/katex.min.js",
+      "katex/katex.min.css",
+      "katex/fonts/*.woff2",
+      "katex/fonts/*.woff"
+    ],
+    "fontFiles": 40,
+    "source": "npm:katex@dist"
+  }
+}

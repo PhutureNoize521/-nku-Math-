@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-setting="system" data-fontsize="md">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f1ea" />
+  <title>拾级 · 数学复习台</title>
+  <meta name="description" content="完全离线的个人数学学习平台：高数 A I 与线性代数的笔记、结构化题库、随机刷题、错题本与对话归档。无需联网，双击即可使用。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318213a'/%3E%3Ctext x='32' y='46' font-size='42' text-anchor='middle' fill='%23ffd9a0' font-family='Georgia,serif'%3E%E2%88%91%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="css/app.css" />
+  <script>
+    /* 首屏前应用主题与字号，避免闪白/闪烁（与 js/ui.js 的存储键保持一致；读取失败则安全回退） */
+    (function () {
+      try {
+        var raw = localStorage.getItem("math-study-platform:progress:v1");
+        var p = raw ? JSON.parse(raw) : null;
+        var s = (p && p.settings) || {};
+        var t = s.theme === "light" || s.theme === "dark" ? s.theme : "system";
+        var dark = t === "dark" || (t === "system" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme-setting", t);
+        document.documentElement.setAttribute("data-fontsize", s.fontSize === "sm" || s.fontSize === "lg" ? s.fontSize : "md");
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main" class="main" tabindex="-1">
+    <div id="view" class="container">
+      <div class="boot-loading" role="status">
+        <span class="boot-spinner" aria-hidden="true"></span>
+        <span>正在加载复习台…</span>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <div id="toast-root" class="toast-root" role="status" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <noscript>
+    <div class="noscript-note">
+      这个学习平台需要启用 JavaScript 才能渲染笔记公式、题库与错题本。全部脚本都在本地 <code>vendor/</code> 与 <code>js/</code> 中，不需要联网。
+    </div>
+  </noscript>
+
+  <!-- 离线依赖：均来自 app/vendor/（随站点复制到 site/vendor/），不访问 CDN -->
+  <script src="vendor/marked/marked.umd.js"></script>
+  <script src="vendor/katex/katex.min.js"></script>
+  <!-- 构建时生成的数据（window.STUDY_DATA），不能用 fetch() 在 file:// 下读取 JSON -->
+  <script src="data/content.js"></script>
+  <!-- 应用脚本：经典脚本按顺序加载（file:// 下不使用 ES Module） -->
+  <script src="js/util.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/markdown.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/views/home.js"></script>
+  <script src="js/views/notes.js"></script>
+  <script src="js/views/problems.js"></script>
+  <script src="js/views/practice.js"></script>
+  <script src="js/views/papers.js"></script>
+  <script src="js/views/mistakes.js"></script>
+  <script src="js/views/archive.js"></script>
+  <script src="js/views/settings.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

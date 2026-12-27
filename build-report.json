@@ -1,0 +1,239 @@
+{
+  "generatedAt": "2026-12-27T09:10:34.508Z",
+  "appVersion": "1.0.0",
+  "node": "v26.13.1",
+  "platformRoot": "C:\\Users\\20832\\Documents\\deepseek-harness\\default-workspace\\study-platform",
+  "outputDir": "C:\\Users\\20832\\Documents\\deepseek-harness\\default-workspace\\study-platform\\site",
+  "sources": {
+    "courses": "data/courses.json",
+    "problemsDir": "data/problems",
+    "problemFiles": [
+      "data/problems/calculus-lagrange-integral.json",
+      "data/problems/linear-algebra-01-basic.json",
+      "data/problems/linear-algebra-02-advanced.json",
+      "data/problems/zhangyu-calculus-01-basic.json",
+      "data/problems/zhangyu-calculus-02-advanced.json",
+      "data/problems/zhangyu-linear-algebra-01-basic.json",
+      "data/problems/zhangyu-linear-algebra-02-advanced.json"
+    ],
+    "archiveDir": "archive",
+    "papersIndex": "data/papers-index.json",
+    "papersDir": "papers",
+    "notes": [
+      {
+        "id": "calc-note-00-scope-and-exam-map",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/00-scope-and-exam-map.md",
+        "wordCount": 22006
+      },
+      {
+        "id": "calc-note-01-limits-continuity",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/01-limits-continuity.md",
+        "wordCount": 34368
+      },
+      {
+        "id": "calc-note-02-derivatives",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/02-derivatives.md",
+        "wordCount": 37844
+      },
+      {
+        "id": "calc-note-03-lagrange-mean-value-deep-dive",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/03-lagrange-mean-value-deep-dive.md",
+        "wordCount": 69539
+      },
+      {
+        "id": "calc-note-03a-lagrange-essentials",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/03a-lagrange-essentials.md",
+        "wordCount": 6622
+      },
+      {
+        "id": "calc-note-04-derivative-applications",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/04-derivative-applications.md",
+        "wordCount": 34582
+      },
+      {
+        "id": "calc-note-05-indefinite-integrals",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/05-indefinite-integrals.md",
+        "wordCount": 22236
+      },
+      {
+        "id": "calc-note-06-definite-integrals",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/06-definite-integrals.md",
+        "wordCount": 34682
+      },
+      {
+        "id": "calc-note-07-differential-equations",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/07-differential-equations.md",
+        "wordCount": 25011
+      },
+      {
+        "id": "calc-note-08-review-plan",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/08-review-plan.md",
+        "wordCount": 3681
+      },
+      {
+        "id": "calc-note-09-2026-instructor-materials",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/09-2026-instructor-materials.md",
+        "wordCount": 4853
+      },
+      {
+        "id": "calc-note-10-multi-mean-value-exam-patterns",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/notes/10-multi-mean-value-exam-patterns.md",
+        "wordCount": 4303
+      },
+      {
+        "id": "la-note-00-overview-and-exam-map",
+        "course": "linear-algebra",
+        "sourcePath": "../linear-algebra-review/notes/00-overview-and-exam-map.md",
+        "wordCount": 10678
+      },
+      {
+        "id": "la-note-01-determinants",
+        "course": "linear-algebra",
+        "sourcePath": "../linear-algebra-review/notes/01-determinants.md",
+        "wordCount": 14334
+      },
+      {
+        "id": "la-note-02-matrices-inverse-adjugate-block-rank",
+        "course": "linear-algebra",
+        "sourcePath": "../linear-algebra-review/notes/02-matrices-inverse-adjugate-block-rank.md",
+        "wordCount": 20970
+      },
+      {
+        "id": "la-note-03-linear-systems-solution-structure",
+        "course": "linear-algebra",
+        "sourcePath": "../linear-algebra-review/notes/03-linear-systems-solution-structure.md",
+        "wordCount": 12373
+      },
+      {
+        "id": "la-note-04-linear-spaces-basis-coordinates",
+        "course": "linear-algebra",
+        "sourcePath": "../linear-algebra-review/notes/04-linear-spaces-basis-coordinates.md",
+        "wordCount": 14193
+      },
+      {
+        "id": "la-note-05-linear-transformations-eigenvalues-diagonalization",
+        "course": "linear-algebra",
+        "sourcePath": "../linear-algebra-review/notes/05-linear-transformations-eigenvalues-diagonalization.md",
+        "wordCount": 20542
+      },
+      {
+        "id": "la-note-06-euclidean-spaces-orthogonality",
+        "course": "linear-algebra",
+        "sourcePath": "../linear-algebra-review/notes/06-euclidean-spaces-orthogonality.md",
+        "wordCount": 20583
+      },
+      {
+        "id": "la-note-07-quadratic-forms-definiteness",
+        "course": "linear-algebra",
+        "sourcePath": "../linear-algebra-review/notes/07-quadratic-forms-definiteness.md",
+        "wordCount": 21846
+      },
+      {
+        "id": "la-note-08-review-plan-and-proof-templates",
+        "course": "linear-algebra",
+        "sourcePath": "../linear-algebra-review/notes/08-review-plan-and-proof-templates.md",
+        "wordCount": 11983
+      },
+      {
+        "id": "la-note-09-verification-log",
+        "course": "linear-algebra",
+        "sourcePath": "../linear-algebra-review/notes/09-verification-log.md",
+        "wordCount": 11499
+      }
+    ],
+    "problemDocs": [
+      {
+        "id": "calc-doc-double-mean-value-practice",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/problems/double-mean-value-practice.md",
+        "wordCount": 4591
+      },
+      {
+        "id": "calc-doc-lagrange-integral-hard-practice",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/problems/lagrange-integral-hard-practice.md",
+        "wordCount": 5539
+      },
+      {
+        "id": "calc-doc-lagrange-integral-web-hard-practice",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/problems/lagrange-integral-web-hard-practice.md",
+        "wordCount": 5961
+      },
+      {
+        "id": "calc-doc-lagrange-typical-problems",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/problems/lagrange-typical-problems.md",
+        "wordCount": 30856
+      },
+      {
+        "id": "calc-doc-zhang-yu-lagrange-selected",
+        "course": "calculus",
+        "sourcePath": "../calculus-final-review/problems/zhang-yu-lagrange-selected.md",
+        "wordCount": 43938
+      }
+    ]
+  },
+  "counts": {
+    "courses": 4,
+    "notes": 22,
+    "problemDocs": 5,
+    "problems": 1179,
+    "problemsByCourse": {
+      "calculus": 37,
+      "linear-algebra": 34,
+      "kaoyan-calculus": 888,
+      "kaoyan-linear-algebra": 220
+    },
+    "notesByCourse": {
+      "calculus": 12,
+      "linear-algebra": 10,
+      "kaoyan-calculus": 0,
+      "kaoyan-linear-algebra": 0
+    },
+    "problemFiles": 7,
+    "archiveEntries": 1,
+    "archiveFilesCopied": 4,
+    "archiveAvailable": true,
+    "papers": 150,
+    "papersByCourse": {
+      "calculus": 60,
+      "linear-algebra": 89,
+      "kaoyan-calculus": 1,
+      "kaoyan-linear-algebra": 0
+    },
+    "papersExternal": 0,
+    "papersFilesCopied": 150,
+    "papersBytesCopied": 84263270,
+    "papersAvailable": true,
+    "outputFiles": 217,
+    "outputBytes": 89972264
+  },
+  "output": {
+    "index": "site/index.html",
+    "contentJs": "site/data/content.js",
+    "contentJsBytes": 3460204,
+    "archiveCopied": true,
+    "papersCopied": true,
+    "appFilesCopied": 62
+  },
+  "vendor": {
+    "marked": "18.4.4",
+    "katex": "0.19.3",
+    "syncedAt": "2026-12-27T03:42:22.470Z"
+  },
+  "warnings": [],
+  "durationMs": 1249
+}
